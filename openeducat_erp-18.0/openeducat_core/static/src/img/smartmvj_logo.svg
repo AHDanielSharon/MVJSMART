@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 130" width="320" height="130">
+  <defs>
+    <style>
+      .mvj-red { fill: #be202e; }
+      .mvj-orange { fill: #f58220; }
+      .mvj-dark { fill: #1a1a2e; }
+      .mvj-text { font-family: 'Segoe UI', 'Arial', sans-serif; font-weight: 700; }
+      .mvj-motto { font-family: 'Georgia', 'Times New Roman', serif; font-style: italic; }
+    </style>
+  </defs>
+
+  <!-- ===== M Letter ===== -->
+  <path d="M6 95 L6 12 L28 12 L52 58 L76 12 L98 12 L98 95 L78 95 L78 46 L60 82 L44 82 L26 46 L26 95 Z" class="mvj-red"/>
+
+  <!-- ===== V Letter (orange overlap) ===== -->
+  <path d="M44 12 L70 12 L105 95 L80 95 Z" class="mvj-orange" opacity="0.92"/>
+  <path d="M105 95 L140 12 L116 12 L80 95 Z" class="mvj-orange" opacity="0.92"/>
+
+  <!-- ===== J Letter ===== -->
+  <path d="M120 12 L165 12 L165 70 C165 88 148 100 128 100 C108 100 96 87 96 75 L116 75 C116 81 121 83 127 83 C134 83 147 77 147 70 L147 32 L120 32 Z" class="mvj-red"/>
+
+  <!-- ===== Right side text block ===== -->
+  <!-- "COLLEGE OF" -->
+  <text x="182" y="38" font-size="15" class="mvj-text mvj-red" letter-spacing="0.5">COLLEGE OF</text>
+  <!-- "ENGINEERING" -->
+  <text x="182" y="60" font-size="18" class="mvj-text mvj-red" letter-spacing="1.2">ENGINEERING</text>
+  <!-- "Since 1982" -->
+  <text x="182" y="78" font-size="13" class="mvj-text mvj-orange" font-weight="600">Since 1982</text>
+
+  <!-- ===== Horizontal rules and motto ===== -->
+  <line x1="6" y1="107" x2="314" y2="107" stroke="#be202e" stroke-width="1.8"/>
+  <text x="160" y="123" font-size="12" class="mvj-motto mvj-red" text-anchor="middle" letter-spacing="0.8">Engineering A Better Tomorrow</text>
+  <line x1="6" y1="128" x2="314" y2="128" stroke="#be202e" stroke-width="1"/>
+</svg>

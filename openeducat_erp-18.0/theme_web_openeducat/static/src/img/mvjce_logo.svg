@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" width="100%" height="100%">
+    <!-- Styles -->
+    <style>
+        .red-text { fill: #be202e; font-family: 'Outfit', 'Montserrat', 'Inter', 'Segoe UI', sans-serif; font-weight: 700; }
+        .orange-text { fill: #f58220; font-family: 'Outfit', 'Montserrat', 'Inter', 'Segoe UI', sans-serif; font-weight: 700; }
+        .thin-line { stroke: #be202e; stroke-width: 2.5; }
+    </style>
+    
+    <!-- Logo Symbol -->
+    <g transform="translate(10, 15)">
+        <!-- Letter M -->
+        <path d="M 10 110 L 10 20 L 40 20 L 65 70 L 90 20 L 120 20 L 120 110 L 95 110 L 95 55 L 75 95 L 55 95 L 35 55 L 35 110 Z" fill="#be202e" />
+        
+        <!-- Letter V (Overlapping) -->
+        <path d="M 60 20 L 90 20 L 125 110 L 95 110 Z" fill="#f58220" opacity="0.95" />
+        <path d="M 125 110 L 160 20 L 130 20 L 95 110 Z" fill="#f58220" opacity="0.95" />
+        
+        <!-- Letter J (Overlapping) -->
+        <path d="M 140 20 L 195 20 L 195 85 C 195 105, 175 115, 155 115 C 135 115, 120 105, 120 90 L 145 90 C 145 98, 150 100, 155 100 C 160 100, 170 95, 170 85 L 170 45 L 140 45 Z" fill="#be202e" />
+    </g>
+
+    <!-- Logo Text (College of Engineering) -->
+    <g transform="translate(225, 25)">
+        <text class="red-text" font-size="28" x="0" y="30" letter-spacing="1">COLLEGE OF</text>
+        <text class="red-text" font-size="34" x="0" y="68" letter-spacing="1.5">ENGINEERING</text>
+        <text class="orange-text" font-size="20" x="0" y="95" font-weight="normal">Since 1982</text>
+    </g>
+
+    <!-- Horizontal Lines and Motto -->
+    <g transform="translate(10, 155)">
+        <line class="thin-line" x1="0" y1="0" x2="580" y2="0" />
+        <text class="red-text" font-size="28" x="290" y="38" text-anchor="middle" letter-spacing="1.5">Engineering A Better Tomorrow</text>
+        <line class="thin-line" x1="0" y1="52" x2="580" y2="52" />
+    </g>
+</svg>

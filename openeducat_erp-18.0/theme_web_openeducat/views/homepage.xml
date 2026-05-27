@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <template id="homepage" inherit_id="website.homepage" name="SmartMVJ Portal - MVJ College of Engineering" priority="99">
+        <xpath expr="." position="replace">
+            <t t-call="website.layout">
+                <div id="wrap" class="oe_structure oe_empty limit-min homepage theme_web_openeducat">
+
+                    <!-- Premium Branded Hero Section -->
+                    <section class="banner-premium o_colored_level">
+                        <div class="container">
+                            <div class="row align-items-center g-5">
+                                <div class="col-lg-7 col-md-12 text-center text-lg-start">
+                                    <div class="hero-badge">
+                                        <span>⚡</span> SmartMVJ Campus Hub
+                                    </div>
+                                    <h1 class="main-title">
+                                        <span class="highlight-text d-block">MVJ College of Engineering</span>
+                                    </h1>
+                                    <div class="motto-banner">
+                                        <strong>"Engineering a Better Tomorrow"</strong>
+                                        <div class="mt-2 text-muted" style="font-size: 0.95rem;">
+                                            Welcome to SmartMVJ, the official unified educational platform powering smart academics, collaborative learning, and digital administrative administration for students and faculty.
+                                        </div>
+                                    </div>
+                                    <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+                                        <a href="/web/login" class="btn btn-lg btn-glow-crimson d-flex align-items-center gap-2">
+                                            <i class="fa fa-sign-in"/> Portal Login
+                                        </a>
+                                        <a href="#hub" class="btn btn-lg btn-outline-white d-flex align-items-center gap-2">
+                                            <i class="fa fa-th-large"/> Explore Portals
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-5 col-md-12 text-center d-none d-lg-block">
+                                    <div class="hero-img-wrapper">
+                                        <img src="/theme_web_openeducat/static/src/img/mvjce_logo.svg" alt="MVJ College of Engineering Logo" class="hero-img img-fluid p-4 bg-white" style="max-height: 250px; border-radius: 20px;" loading="lazy"/>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Student & Teacher Core Hub Section -->
+                    <section id="hub" class="hub-section o_colored_level">
+                        <div class="container">
+                            <div class="row justify-content-center text-center">
+                                <div class="col-lg-8">
+                                    <h2 class="hub-title fw-bold">Smart Campus Access Hub</h2>
+                                    <div class="hub-motto-callout">
+                                        Engineering a Better Tomorrow
+                                    </div>
+                                    <p class="text-muted fs-5 mb-5">
+                                        Easily navigate through your academic resources. Whether you are a scholar tracking your progress or a mentor organizing batches, SmartMVJ streamlines your workflow.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="row g-5">
+                                <!-- Student friendly column -->
+                                <div class="col-lg-6">
+                                    <div class="p-4 rounded-4" style="background: rgba(10, 37, 64, 0.02); border: 1px dashed rgba(10, 37, 64, 0.15);">
+                                        <div class="text-center text-lg-start">
+                                            <span class="role-badge-student">Student Portal</span>
+                                            <h3 class="fw-bold mb-4" style="color: #0a2540;">Scholar Utilities</h3>
+                                        </div>
+                                        
+                                        <div class="row g-4">
+                                            <div class="col-md-6">
+                                                <div class="glass-card p-4 h-100">
+                                                    <div class="card-icon-wrapper">
+                                                        <i class="fa fa-graduation-cap"/>
+                                                    </div>
+                                                    <h5 class="fw-bold">Academics</h5>
+                                                    <p class="text-muted small mb-0">View registered courses, active batches, and study curricula.</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="glass-card p-4 h-100">
+                                                    <div class="card-icon-wrapper" style="color: #be202e; background: rgba(190, 32, 46, 0.05);">
+                                                        <i class="fa fa-calendar-check-o"/>
+                                                    </div>
+                                                    <h5 class="fw-bold">Attendance</h5>
+                                                    <p class="text-muted small mb-0">Track real-time session, subject, and general daily attendance.</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="glass-card p-4 h-100">
+                                                    <div class="card-icon-wrapper">
+                                                        <i class="fa fa-book"/>
+                                                    </div>
+                                                    <h5 class="fw-bold">Digital Library</h5>
+                                                    <p class="text-muted small mb-0">Reserve library media, track books lent, and search catalogs.</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="glass-card p-4 h-100">
+                                                    <div class="card-icon-wrapper" style="color: #be202e; background: rgba(190, 32, 46, 0.05);">
+                                                        <i class="fa fa-file-text-o"/>
+                                                    </div>
+                                                    <h5 class="fw-bold">Examinations</h5>
+                                                    <p class="text-muted small mb-0">Check schedules, hall tickets, mark sheets, and results.</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="glass-card p-4 h-100">
+                                                    <div class="card-icon-wrapper">
+                                                        <i class="fa fa-credit-card"/>
+                                                    </div>
+                                                    <h5 class="fw-bold">Fee Center</h5>
+                                                    <p class="text-muted small mb-0">View invoices, track fee schedules, and make online payments.</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="glass-card p-4 h-100">
+                                                    <div class="card-icon-wrapper" style="color: #be202e; background: rgba(190, 32, 46, 0.05);">
+                                                        <i class="fa fa-clipboard"/>
+                                                    </div>
+                                                    <h5 class="fw-bold">Assignments</h5>
+                                                    <p class="text-muted small mb-0">Submit homework projects, lab records, and get grades.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Teacher friendly column -->
+                                <div class="col-lg-6">
+                                    <div class="p-4 rounded-4" style="background: rgba(190, 32, 46, 0.02); border: 1px dashed rgba(190, 32, 46, 0.15);">
+                                        <div class="text-center text-lg-start">
+                                            <span class="role-badge-teacher">Faculty Hub</span>
+                                            <h3 class="fw-bold mb-4" style="color: #be202e;">Mentor Toolkit</h3>
+                                        </div>
+
+                                        <div class="row g-4">
+                                            <div class="col-md-6">
+                                                <div class="glass-card p-4 h-100">
+                                                    <div class="card-icon-wrapper">
+                                                        <i class="fa fa-users"/>
+                                                    </div>
+                                                    <h5 class="fw-bold">Classroom Mgmt</h5>
+                                                    <p class="text-muted small mb-0">Allocate physical lecture halls, labs, and schedule streams.</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="glass-card p-4 h-100">
+                                                    <div class="card-icon-wrapper" style="color: #be202e; background: rgba(190, 32, 46, 0.05);">
+                                                        <i class="fa fa-edit"/>
+                                                    </div>
+                                                    <h5 class="fw-bold">Academic Grading</h5>
+                                                    <p class="text-muted small mb-0">Evaluate assignments, calculate GPAs, and post exam marks.</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="glass-card p-4 h-100">
+                                                    <div class="card-icon-wrapper">
+                                                        <i class="fa fa-user-circle-o"/>
+                                                    </div>
+                                                    <h5 class="fw-bold">Mentorship</h5>
+                                                    <p class="text-muted small mb-0">Manage student categories, track progress, and provide counseling.</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="glass-card p-4 h-100">
+                                                    <div class="card-icon-wrapper" style="color: #be202e; background: rgba(190, 32, 46, 0.05);">
+                                                        <i class="fa fa-clock-o"/>
+                                                    </div>
+                                                    <h5 class="fw-bold">Timetables</h5>
+                                                    <p class="text-muted small mb-0">Coordinate academic years, semester terms, and class hours.</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="glass-card p-4 h-100">
+                                                    <div class="card-icon-wrapper">
+                                                        <i class="fa fa-id-badge"/>
+                                                    </div>
+                                                    <h5 class="fw-bold">Admission Processing</h5>
+                                                    <p class="text-muted small mb-0">Review pending admissions registers and approve new enrollments.</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="glass-card p-4 h-100">
+                                                    <div class="card-icon-wrapper" style="color: #be202e; background: rgba(190, 32, 46, 0.05);">
+                                                        <i class="fa fa-check-square-o"/>
+                                                    </div>
+                                                    <h5 class="fw-bold">Roll Call Logs</h5>
+                                                    <p class="text-muted small mb-0">Take class rosters, log attendances, and submit to backoffice.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Glowing Campus Stats Dashboard -->
+                    <section class="stats-section-premium o_colored_level">
+                        <div class="container">
+                            <div class="row text-center mb-5">
+                                <div class="col-12">
+                                    <span class="text-uppercase fw-bold text-white-50" style="letter-spacing: 2px; font-size: 0.9rem;">Institutional Achievements</span>
+                                    <h2 class="text-white fw-bold mt-2">Campus Statistics At A Glance</h2>
+                                </div>
+                            </div>
+                            <div class="row g-4 justify-content-center">
+                                <div class="col-lg-3 col-md-6 col-sm-6">
+                                    <div class="stat-glow-box">
+                                        <div class="stat-icon"><i class="fa fa-user-circle"/></div>
+                                        <div class="stat-number">6,500+</div>
+                                        <div class="stat-label">Active Scholars</div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-6 col-sm-6">
+                                    <div class="stat-glow-box">
+                                        <div class="stat-icon" style="color: #ff8e98;"><i class="fa fa-users"/></div>
+                                        <div class="stat-number">350+</div>
+                                        <div class="stat-label">Expert Faculty</div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-6 col-sm-6">
+                                    <div class="stat-glow-box">
+                                        <div class="stat-icon"><i class="fa fa-graduation-cap"/></div>
+                                        <div class="stat-number">94%</div>
+                                        <div class="stat-label">Placement Record</div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3 col-md-6 col-sm-6">
+                                    <div class="stat-glow-box">
+                                        <div class="stat-icon" style="color: #ff8e98;"><i class="fa fa-trophy"/></div>
+                                        <div class="stat-number">25+</div>
+                                        <div class="stat-label">Research Patents</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Campus News & Upcoming Events Grid -->
+                    <section class="events-premium o_colored_level">
+                        <div class="container">
+                            <div class="row justify-content-between align-items-end mb-5">
+                                <div class="col-lg-6 text-center text-lg-start">
+                                    <span class="text-uppercase fw-bold text-muted" style="letter-spacing: 1.5px; font-size: 0.85rem; color: #be202e !important;">Stay Updated</span>
+                                    <h2 class="fw-bold mt-2" style="color: #0a2540;">Upcoming Events &amp; Workshops</h2>
+                                </div>
+                                <div class="col-lg-4 text-center text-lg-end d-none d-lg-block">
+                                    <div class="text-uppercase fw-bold fs-6" style="color: #be202e;">Engineering a Better Tomorrow</div>
+                                </div>
+                            </div>
+
+                            <div class="row g-4">
+                                <div class="col-lg-4 col-md-6">
+                                    <div class="event-card glass-card h-100 d-flex flex-column">
+                                        <div class="position-relative">
+                                            <img src="/theme_web_openeducat/static/src/img/banner/course-01-min.jpg" alt="National Tech Summit" class="event-img"/>
+                                            <span class="event-badge">Tech Summit</span>
+                                        </div>
+                                        <div class="p-4 flex-grow-1 d-flex flex-column justify-content-between">
+                                            <div>
+                                                <div class="d-flex justify-content-between text-muted small mb-3">
+                                                    <span><i class="fa fa-map-marker me-1"/> MVJCE Auditorium</span>
+                                                    <span><i class="fa fa-clock-o me-1"/> 09:00 AM</span>
+                                                </div>
+                                                <h4 class="fw-bold mb-3" style="color: #0a2540;">National Technical Symposium</h4>
+                                                <p class="text-muted small">Bringing together leading industrialists and researchers to exchange ideas on emerging trends in engineering and computing sciences.</p>
+                                            </div>
+                                            <button class="btn btn-glow-crimson w-100 mt-4 py-2">Get Ticket</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4 col-md-6">
+                                    <div class="event-card glass-card h-100 d-flex flex-column">
+                                        <div class="position-relative">
+                                            <img src="/theme_web_openeducat/static/src/img/banner/course-02-min.jpg" alt="AI Bootcamp" class="event-img"/>
+                                            <span class="event-badge" style="background: #0a2540;">AI/ML Hub</span>
+                                        </div>
+                                        <div class="p-4 flex-grow-1 d-flex flex-column justify-content-between">
+                                            <div>
+                                                <div class="d-flex justify-content-between text-muted small mb-3">
+                                                    <span><i class="fa fa-map-marker me-1"/> Seminar Hall 2</span>
+                                                    <span><i class="fa fa-clock-o me-1"/> 10:30 AM</span>
+                                                </div>
+                                                <h4 class="fw-bold mb-3" style="color: #0a2540;">Deep Learning &amp; AI Bootcamp</h4>
+                                                <p class="text-muted small">A hands-on coding workshop on training neural networks, exploring computer vision models, and fine-tuning LLMs.</p>
+                                            </div>
+                                            <button class="btn btn-glow-crimson w-100 mt-4 py-2">Get Ticket</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4 col-md-6">
+                                    <div class="event-card glass-card h-100 d-flex flex-column">
+                                        <div class="position-relative">
+                                            <img src="/theme_web_openeducat/static/src/img/banner/course-03-min.jpg" alt="Project Expo" class="event-img"/>
+                                            <span class="event-badge">Exhibition</span>
+                                        </div>
+                                        <div class="p-4 flex-grow-1 d-flex flex-column justify-content-between">
+                                            <div>
+                                                <div class="d-flex justify-content-between text-muted small mb-3">
+                                                    <span><i class="fa fa-map-marker me-1"/> Main Exhibition Arena</span>
+                                                    <span><i class="fa fa-clock-o me-1"/> 08:30 AM</span>
+                                                </div>
+                                                <h4 class="fw-bold mb-3" style="color: #0a2540;">Innovative Projects Expo</h4>
+                                                <p class="text-muted small">An annual showcase of final-year engineering projects and innovations created by the smart scholars of MVJCE.</p>
+                                            </div>
+                                            <button class="btn btn-glow-crimson w-100 mt-4 py-2">Get Ticket</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Branded Premium Institutional Footer -->
+                    <footer class="footer-premium o_colored_level">
+                        <div class="container">
+                            <div class="row g-5">
+                                <div class="col-lg-5 col-md-12 text-center text-lg-start">
+                                    <img src="/theme_web_openeducat/static/src/img/mvjce_logo.svg" alt="MVJ College of Engineering Logo" class="footer-logo bg-white p-3 rounded-2" style="max-height: 80px; width: auto;"/>
+                                    <p class="mt-4" style="font-size: 0.95rem; max-width: 450px;">
+                                        MVJ College of Engineering, established in 1982, is a leading academic institution located in Bengaluru. We are dedicated to imparting high-quality technical education and nurturing student leadership.
+                                    </p>
+                                    <div class="footer-motto">
+                                        "Engineering a Better Tomorrow"
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-3 col-md-6">
+                                    <h5>Quick Links</h5>
+                                    <ul class="footer-links">
+                                        <li><a href="/web/login">Student Login</a></li>
+                                        <li><a href="/web/login">Faculty Portal</a></li>
+                                        <li><a href="/web/login">Administration Console</a></li>
+                                        <li><a href="#hub">Campus Dashboard</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="col-lg-4 col-md-6">
+                                    <h5>Contact SmartMVJ Helpdesk</h5>
+                                    <p class="small">
+                                        Near ITPB, Whitefield, Bengaluru - 560067<br/>
+                                        Karnataka, India
+                                    </p>
+                                    <p class="small mt-3">
+                                        <i class="fa fa-envelope me-2" style="color: #be202e;"/> support@smartmvj.edu.in<br/>
+                                        <i class="fa fa-phone me-2" style="color: #be202e;"/> +91 80 4299 1000
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="row copyright-bar">
+                                <div class="col-md-6 text-center text-md-start">
+                                    &amp;copy; 2026 MVJ College of Engineering. All rights reserved.
+                                </div>
+                                <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+                                    SmartMVJ Powered Hub | Motto: Engineering a Better Tomorrow
+                                </div>
+                            </div>
+                        </div>
+                    </footer>
+
+                </div>
+            </t>
+        </xpath>
+    </template>
+</odoo>

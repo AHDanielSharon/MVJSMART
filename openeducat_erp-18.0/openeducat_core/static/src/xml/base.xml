@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- vim:fdl=1: -->
+<templates id="template" xml:space="preserve">
+<t t-extend="Login">
+    <t t-jquery="img" t-operation="replace">
+    <img src='/openeducat_core/static/src/img/smartmvj_logo.svg'
+    width="260px" alt="MVJ College of Engineering - SmartMVJ"/>
+    </t>
+     <t t-jquery="div.oe_login_footer" t-operation="after">
+            <div class="oe_login_footer" style="top:250px; text-align:center; padding:8px 0;">
+                <span style="color:#be202e; font-style:italic; font-size:0.9rem;">&#8220;Engineering a Better Tomorrow&#8221;</span>
+                &amp;nbsp;&amp;mdash;&amp;nbsp;
+                <span style="color:#0a2540; font-size:0.85rem;">SmartMVJ | MVJ College of Engineering</span>
+            </div>
+     </t>
+</t>
+<t t-extend="WebClient">
+    <t t-jquery="span.url" t-operation="replace">
+        <span class="url"><a id="support_link" href="https://www.mvjce.edu.in" target="_blank"></a></span>
+    </t>
+</t>
+</templates>

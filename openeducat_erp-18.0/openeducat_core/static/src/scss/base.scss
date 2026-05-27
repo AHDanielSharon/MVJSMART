@@ -1,0 +1,113 @@
+@charset "utf-8";
+
+/* =====================================================
+   SmartMVJ - MVJ College of Engineering
+   Login Page Styling
+   "Engineering a Better Tomorrow"
+   ===================================================== */
+
+/* Login page background */
+.o_login_screen {
+  background: linear-gradient(135deg, #0a2540 0%, #1a3a5c 50%, #0f172a 100%) !important;
+  position: relative;
+}
+
+.o_login_screen::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(circle at 20% 50%, rgba(190, 32, 46, 0.15) 0%, transparent 60%),
+              radial-gradient(circle at 80% 20%, rgba(10, 37, 64, 0.3) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Login card */
+.o_login_screen .card,
+.o_login_screen .oe_login_form {
+  border-radius: 16px !important;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4) !important;
+  border: 1px solid rgba(255,255,255,0.08) !important;
+}
+
+/* Login button */
+.o_login_screen .btn-primary,
+.oe_login .btn-primary {
+  background-color: #be202e !important;
+  border-color: #be202e !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.5px;
+  box-shadow: 0 6px 20px rgba(190, 32, 46, 0.35) !important;
+  transition: all 0.3s ease !important;
+}
+
+.o_login_screen .btn-primary:hover,
+.oe_login .btn-primary:hover {
+  background-color: #d42232 !important;
+  border-color: #d42232 !important;
+  box-shadow: 0 8px 25px rgba(190, 32, 46, 0.5) !important;
+  transform: translateY(-1px) !important;
+}
+
+/* Login form inputs */
+.o_login_screen .form-control,
+.oe_login input[type="text"],
+.oe_login input[type="password"],
+.oe_login input[type="email"] {
+  border-radius: 8px !important;
+  border-color: #dee2e6 !important;
+  font-size: 0.95rem !important;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.o_login_screen .form-control:focus,
+.oe_login input:focus {
+  border-color: #be202e !important;
+  box-shadow: 0 0 0 3px rgba(190, 32, 46, 0.12) !important;
+}
+
+/* Login footer branding */
+.oe_login_footer {
+  color: rgba(255,255,255,0.75) !important;
+  font-size: 0.85rem !important;
+  text-align: center !important;
+}
+
+.oe_login_footer a,
+.oe_login_footer span {
+  color: rgba(255,255,255,0.85) !important;
+}
+
+/* Legacy styles */
+.openerp .oe_login .oe_login_bottom {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to bottom, #0a2540, #0f172a);
+}
+
+.openerp .oe_login .oe_login_logo {
+  position: absolute;
+  top: -100px;
+  left: 0;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.openerp .oe_login button {
+  cursor: pointer;
+  padding: 8px 20px;
+  border: none;
+  color: white;
+  margin: 0;
+  background-color: #be202e;
+  background-image: linear-gradient(to bottom, #d42232, #be202e);
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(190, 32, 46, 0.3);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}

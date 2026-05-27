@@ -1,0 +1,200 @@
+.g2_review_container{
+    .js_close_popup{
+        z-index: 1055;
+        position: absolute;
+        top: 0;
+        left: auto;
+        bottom: auto;
+        right: 0;
+        width: 2.5rem;
+        height: 2.5rem;
+        line-height: 2.5rem;
+        background-color: #212529 !important;
+        color: #fdbb18;
+        box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+        cursor: pointer;
+        font-size: 1.25rem;
+        text-align: center;
+    }
+
+}
+.o_notebook{
+    width: 100%
+}
+.truncate-email a {
+        display: block;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        vertical-align: top;
+    }
+
+.o_MessagingMenu, .o_mail_systray_item{
+.o_MessagingMenu_dropdownMenu.dropdown-menu, .o_mail_systray_dropdown.dropdown-menu {
+    top: 100%;
+}
+}
+.o_web_client .o_form_view{
+    .o_stat_text{
+        white-space: inherit !important;
+        overflow: inherit !important;
+    }
+    .oe_button_box .oe_stat_button{
+        display: inline-flex !important;
+        white-space: inherit !important;
+        //border-bottom: 1px solid #dee2e6 !important;
+        height: 55px;
+        padding: 6px 6px 6px 0 !important;
+        border: 1px solid #dee2e6 !important;
+        align-items: center;
+        //margin-bottom: 2px;
+//         border-right: 0 !important;
+    }
+}
+
+.o_form_view{
+    .o_form_sheet_bg{
+//         .o_form_sheet{
+//             display: -webkit-box;
+//             display: -webkit-flex;
+//             display: flex;
+//             -webkit-flex-wrap: wrap;
+//             flex-wrap: wrap;
+//             margin-right: -16px;
+//             margin-left: -16px;
+//             margin: auto;
+//         }
+        .o_field_image{
+            order: -1;
+            margin-right: 1rem !important;
+        }
+        .oe_title{
+            order: -1;
+
+            h1{
+                tr td{
+                    display: grid;
+                    width: 250px;
+
+                    .o_field_translate{
+                        font-size: 22px;
+                        margin-bottom: 8px;
+                    }
+                }
+            }
+        }
+        .o_input_dropdown{
+            input{
+                margin-bottom: 5px;
+            }
+        }
+        .oe_button_box{
+            flex: 0 0 66.66666667%;
+            max-width: 66.66666667%;
+            box-shadow: unset;
+            margin-left: auto !important;
+        }
+        .oe_button_box .oe_stat_button{
+            display: -webkit-inline-box !important;
+            display: -webkit-inline-flex !important;
+            display: inline-flex !important;
+            white-space: inherit !important;
+            height: 55px;
+            padding: 6px 6px 6px 0 !important;
+            border: 1px solid #dee2e6 !important;
+            align-items: center;
+            /* margin-bottom: 2px; */
+//             border-right: 0 !important;
+            border-top: 0 !important;
+            width: -webkit-fill-available;
+            width: -moz-available;
+            flex: 0 0 33.33333333%;
+//             max-width: 33.33333333%;
+        }
+        .o_group.o_inner_group{
+            margin-top: 32px;
+        }
+        .course_info{
+            flex: 0 0 33.33333333%;
+            max-width: 33.33333333%;
+            margin-top: 0 !important;
+
+            td span{
+                font-size: 14px;
+            }
+
+            label{
+                font-size: 18px;
+            }
+        }
+        .student-name, .faculty-name{
+            .o_field_widget {
+                input.o_field_translate{
+                    padding-right: 0 !important;
+                }
+            }
+        }
+        @media only screen and (max-device-width: 1366px) and (-webkit-min-device-pixel-ratio: 2){
+            .oe_button_box{
+                flex: 0 0 58.33333333%;
+                max-width: 58.33333333%;
+            }
+        }
+    }
+}
+
+/* =====================================================
+   SmartMVJ - MVJ College of Engineering
+   Backend Brand Accents & UI Enhancements
+   "Engineering a Better Tomorrow"
+   ===================================================== */
+
+// MVJCE Brand Colors
+$mvj-crimson: #be202e;
+$mvj-navy: #0a2540;
+$mvj-orange: #f58220;
+
+// Subtle top brand bar in the backend
+.o_web_client .o_main_navbar {
+    border-bottom: 3px solid $mvj-crimson !important;
+}
+
+// Accent on active menu items
+.o_web_client .o_menu_sections > .o_nav_entry.active,
+.o_web_client .o_menu_sections > .o_dropdown.show > .o_nav_entry {
+    color: $mvj-crimson !important;
+    border-bottom: 2px solid $mvj-crimson !important;
+}
+
+// SmartMVJ branded Kanban/list highlight
+.o_form_view .o_field_widget .o_input:focus,
+.o_list_view .o_field_widget .o_input:focus {
+    border-color: $mvj-crimson !important;
+    box-shadow: 0 0 0 2px rgba(190, 32, 46, 0.12) !important;
+}
+
+// Stat button accent on hover
+.oe_button_box .oe_stat_button:hover {
+    border-color: $mvj-crimson !important;
+    color: $mvj-crimson !important;
+    background: rgba(190, 32, 46, 0.04) !important;
+    transition: all 0.25s ease !important;
+}
+
+// Primary buttons → MVJCE Crimson
+.btn-primary {
+    background-color: $mvj-crimson !important;
+    border-color: $mvj-crimson !important;
+}
+
+.btn-primary:hover {
+    background-color: darken(#be202e, 8%) !important;
+    border-color: darken(#be202e, 8%) !important;
+}
+
+// Dashboard org info panel polishing
+.o_dashboard_org_info {
+    border-top: 2px solid rgba(190, 32, 46, 0.2);
+    padding-top: 16px;
+    margin-top: 8px;
+}
